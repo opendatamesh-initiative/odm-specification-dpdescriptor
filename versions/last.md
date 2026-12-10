@@ -358,6 +358,8 @@ This object MAY be extended with [Specification Extensions](#specification-exten
 
 The `Team Member Object` describes a member of the data product's team and the role the member plays.
 
+The same `username` MAY appear more than once in `members` to give one person several roles. Each entry is one (username, role) pair.
+
 ##### Fixed Fields
 
 Field Name | Type | Description

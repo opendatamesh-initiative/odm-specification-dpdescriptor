@@ -26,6 +26,11 @@
                     "dateIn": "2026-01-10"
                 },
                 {
+                    "username": "jane.smith@company-xyz.com",
+                    "name": "Jane Smith",
+                    "role": "business owner"
+                },
+                {
                     "username": "mark.brown@company-xyz.com",
                     "name": "Mark Brown",
                     "role": "technical owner",
