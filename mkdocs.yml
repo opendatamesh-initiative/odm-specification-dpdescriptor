@@ -38,8 +38,8 @@ nav:
       - './specifications/README.md'
       - 'Data Product Descriptor':
           - './specifications/dpds/README.md'
-          - 'Specification': './specifications/dpds/1.0.0.md'
-          - 'JSON Schema': './specifications/dpds/1.0.0/schema.md'
+          - 'Specification': './specifications/dpds/1.1.0.md'
+          - 'JSON Schema': './specifications/dpds/1.1.0/schema.md'
       - 'DatastoreAPI':
           - './specifications/dsas/README.md'
           - 'Specification': './specifications/dsas/1.0.0.md'
