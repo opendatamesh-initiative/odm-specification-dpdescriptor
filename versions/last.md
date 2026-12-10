@@ -367,8 +367,8 @@ Field Name | Type | Description
 <a name="teamMemberUsername"></a>username | `string` | **(REQUIRED)** The identifier of the member. It's RECOMMENDED to use the username or the corporate mail of the member, in the same form used for the owner's [`id`](#infoOwnerId).
 <a name="teamMemberName"></a>name | `string` | The full name of the member.
 <a name="teamMemberRole"></a>role | `string` | The role the member plays in the team. Any value is allowed. The following values are RECOMMENDED: `owner`, `data steward`, `technical owner`, `business owner`. Tools SHOULD compare roles case-insensitively.
-<a name="teamMemberDateIn"></a>dateIn | `string:date` | The date when the member joined the team, in the ISO 8601 format `YYYY-MM-DD`.
-<a name="teamMemberDateOut"></a>dateOut | `string:date` | The date when the member left the team, in the ISO 8601 format `YYYY-MM-DD`. If both are set, `dateOut` SHOULD NOT be before `dateIn`.
+<a name="teamMemberDateIn"></a>dateIn | `string:date` | The first day the member is part of the team, in the ISO 8601 format `YYYY-MM-DD`.
+<a name="teamMemberDateOut"></a>dateOut | `string:date` | The date when the member left the team, in the ISO 8601 format `YYYY-MM-DD`: the first day the member is no longer part of the team (the member is part of it up to the day before). If not set, the member has not left. If both are set, `dateOut` SHOULD NOT be before `dateIn`.
 <a name="teamMemberReplacedByUsername"></a>replacedByUsername | `string` | The [`username`](#teamMemberUsername) of the member who replaced this member.
 <a name="teamMemberDescription"></a>description | `string` | The member description. [CommonMark syntax](https://spec.commonmark.org/) MAY be used for rich text representation.
 <a name="teamMemberTags"></a>tags | [`string`] | A list of tags associated to the member.
