@@ -1,0 +1,64 @@
+{
+    "dataProductDescriptor": "1.1.0",
+    "info": {
+        "fullyQualifiedName": "urn:dpds:com.company-xyz:dataproducts:tripExecution:1",
+        "name": "tripExecution",
+        "version": "1.2.3",
+        "domain": "Transport Management",
+        "owner": {
+            "id": "john.doe@company-xyz.com",
+            "name": "John Doe"
+        },
+        "team": {
+            "id": "transport-management",
+            "name": "Transport Management Team",
+            "description": "The team that builds and runs the transport management data products.",
+            "members": [
+                {
+                    "username": "john.doe@company-xyz.com",
+                    "name": "John Doe",
+                    "role": "owner"
+                },
+                {
+                    "username": "jane.smith@company-xyz.com",
+                    "name": "Jane Smith",
+                    "role": "data steward",
+                    "dateIn": "2026-01-10"
+                },
+                {
+                    "username": "mark.brown@company-xyz.com",
+                    "name": "Mark Brown",
+                    "role": "technical owner",
+                    "dateOut": "2026-06-30",
+                    "replacedByUsername": "alice.white@company-xyz.com"
+                },
+                {
+                    "username": "alice.white@company-xyz.com",
+                    "name": "Alice White",
+                    "role": "technical owner",
+                    "dateIn": "2026-07-01",
+                    "x-note": "Took over the technical ownership in July 2026"
+                }
+            ],
+            "tags": [
+                "transport"
+            ],
+            "customProperties": [
+                {
+                    "property": "costCenter",
+                    "value": "CC-1234"
+                }
+            ],
+            "authoritativeDefinitions": [
+                {
+                    "url": "https://wiki.company-xyz.com/teams/transport-management",
+                    "type": "canonicalUrl",
+                    "description": "The team page on the company wiki"
+                }
+            ]
+        }
+    },
+    "interfaceComponents": {
+        "outputPorts": []
+    }
+}

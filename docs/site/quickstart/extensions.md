@@ -5,17 +5,17 @@ The [Data Product Descriptor Specification (DPDS)](../overview/README.md) can be
 ## Use an external specification
 For all components of a data product descriptor documents that can be better defined by a dedicated specification or an existing standard, DPDS does not try to reinvent the wheel.  It allows you to define the specific component using the external specification you prefer, even a custom one. 
 
-Through the [Standard Definition Object](../resources/specifications/last.md#standard-definition-object) it is possible to describe a component in a data product descriptor document,  using an external specification or standard.  These are the mandatory fields of the [Standard Definition Object](../resources/specifications/last.md#standard-definition-object):
+Through the [Standard Definition Object](../specifications/dpds/1.1.0.md#standard-definition-object) it is possible to describe a component in a data product descriptor document,  using an external specification or standard.  These are the mandatory fields of the [Standard Definition Object](../specifications/dpds/1.1.0.md#standard-definition-object):
 
 - `specification` (**string**): The unique name of the specification used (ex. OpenAPI, AsyncAPI, DatastoreAPI, etc....)
 - `definition` (**string** or [Reference Object] or [External Resource Object]): The definition of the given component compliant with the specification defined in the `specification` field.
 
 Even if not mandatory it is RECOMMENDED to specify also the used specification version through the `version` field. If this field is not specified the specification version MUST be included in the definition itself.
 
-The [Standard Definition Object](../resources/specifications/last.md#standard-definition-object) can be extended with other fields with **"x-" prefix** as needed.
+The [Standard Definition Object](../specifications/dpds/1.1.0.md#standard-definition-object) can be extended with other fields with **"x-" prefix** as needed.
 
 ???+ note 
-    In the current release of DPDS the [Standard Definition Object](../resources/specifications/last.md#standard-definition-object) is used to define API of services exposed by the data product.
+    In the current release of DPDS the [Standard Definition Object](../specifications/dpds/1.1.0.md#standard-definition-object) is used to define API of services exposed by the data product.
 
 The following example shows an output port component that exposes streaming services and uses <a href="https://www.asyncapi.com/docs/reference/specification/v2.5.0" target="_blank">version 2.5.0 of AsyncAPI specification :octicons-link-external-24:</a> to define them. 
 
